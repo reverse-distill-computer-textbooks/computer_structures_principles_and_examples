@@ -20,13 +20,24 @@ Open [index.html](index.html) via GitHub Pages, or read the Markdown files direc
 - [08 · Computer networks and reliable systems](module-08.md)
 - [09 · Architecture case-study laboratory](module-09.md)
 
+## Bonus historical chapters (1971 → 1982)
+
+- [10 · Bonus: Rotating memory and timing-aware code](module-10.md)
+- [11 · Bonus: Unusual instruction formats and arithmetic](module-11.md)
+- [12 · Bonus: Decimal business machines and desktop calculators](module-12.md)
+- [13 · Bonus: Dedicated controllers, displays and real-time I/O](module-13.md)
+- [14 · Bonus: Hardware designed around languages](module-14.md)
+- [15 · Bonus: Early computer families and distributed systems](module-15.md)
+
+The edition comparison uses the 1971 and 1982 tables of contents and the 1982 preface. Absence of a standalone case study is distinguished from removal of an entire concept. Individual editorial motivations are identified as interpretations unless documented.
+
 ## Study method
 
 Read the design problem, explain the alternative, identify the trade-off, execute the Python 3 examples, then answer the exam checks without looking. SystemVerilog snippets illustrate RTL and require a simulator/testbench for dynamic testing.
 
 ## Publishing
 
-In repository Settings → Pages, choose Deploy from a branch, main, /(root), if available. The repository is private at setup; Pages availability and public visibility depend on organization policy and plan. Do not change visibility without authorization. Expected project URL once enabled: https://reverse-distill-computer-textbooks.github.io/computer_structures_principles_and_examples/
+In repository Settings → Pages, choose Deploy from a branch, main, /(root), if available. The repository is public. Pages must be enabled in the repository settings before the site is served. Expected project URL once enabled: https://reverse-distill-computer-textbooks.github.io/computer_structures_principles_and_examples/
 
 To add a module, create its Markdown file and add its path/title to the manifest in index.html. Diagrams use paths relative to the repository root.
 
