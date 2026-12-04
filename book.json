@@ -1,0 +1,565 @@
+{
+  "parts": [
+    {
+      "title": "Fundamentals",
+      "sections": [
+        {
+          "title": "Abstraction and notation",
+          "chapters": [
+            {
+              "id": "ch-01",
+              "number": 1,
+              "title": "Evolution of computer classes",
+              "page": 4,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0020.htm"
+            },
+            {
+              "id": "ch-02",
+              "number": 2,
+              "title": "Choosing a structural abstraction",
+              "page": 9,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0025.htm"
+            },
+            {
+              "id": "ch-03",
+              "number": 3,
+              "title": "Reading PMS system diagrams",
+              "page": 17,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0033.htm"
+            },
+            {
+              "id": "ch-04",
+              "number": 4,
+              "title": "Specifying instructions with ISPS",
+              "page": 23,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0039.htm"
+            }
+          ]
+        },
+        {
+          "title": "Function, structure and performance",
+          "chapters": [
+            {
+              "id": "ch-05",
+              "number": 5,
+              "title": "Measuring computer function and performance",
+              "page": 39,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0055.htm"
+            },
+            {
+              "id": "ch-06",
+              "number": 6,
+              "title": "Structural dimensions of a computer",
+              "page": 62,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0078.htm"
+            }
+          ]
+        },
+        {
+          "title": "Historical computers",
+          "chapters": [
+            {
+              "id": "ch-07",
+              "number": 7,
+              "title": "Manchester Mark 1 and stored programs",
+              "page": 107,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0123.htm"
+            },
+            {
+              "id": "ch-08",
+              "number": 8,
+              "title": "PDP-8: from instruction to circuit",
+              "page": 110,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0126.htm",
+              "path": "chapters/ch-08.md"
+            },
+            {
+              "id": "ch-09",
+              "number": 9,
+              "title": "The Burroughs B 5000",
+              "page": 129,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0145.htm"
+            },
+            {
+              "id": "ch-10",
+              "number": 10,
+              "title": "One address space for storage",
+              "page": 135,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0151.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Regions of computer design",
+      "sections": [
+        {
+          "title": "Microprogrammed processors",
+          "chapters": [
+            {
+              "id": "ch-11",
+              "number": 11,
+              "title": "Wilkes and microprogrammed control",
+              "page": 158,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0174.htm"
+            },
+            {
+              "id": "ch-12",
+              "number": 12,
+              "title": "System/360 Model 30: microcode on a byte-wide datapath",
+              "page": 164,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0180.htm",
+              "path": "chapters/ch-12.md"
+            },
+            {
+              "id": "ch-13",
+              "number": 13,
+              "title": "Am2901 and Am2909: building with bit slices",
+              "page": 168,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0184.htm",
+              "path": "chapters/ch-13.md"
+            },
+            {
+              "id": "ch-14",
+              "number": 14,
+              "title": "Am2903 and Am2910: arithmetic and microsequencing",
+              "page": 186,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0202.htm",
+              "path": "chapters/ch-14.md"
+            },
+            {
+              "id": "ch-15",
+              "number": 15,
+              "title": "A microprogrammed PDP-8 built with AMD slices",
+              "page": 219,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0235.htm",
+              "path": "chapters/ch-15.md"
+            }
+          ]
+        },
+        {
+          "title": "Memory and processes",
+          "chapters": [
+            {
+              "id": "ch-16",
+              "number": 16,
+              "title": "Stacks in the Burroughs B6500/B7500",
+              "page": 244,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0260.htm"
+            },
+            {
+              "id": "ch-17",
+              "number": 17,
+              "title": "Architecture of the ICL 2900",
+              "page": 251,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0267.htm"
+            }
+          ]
+        },
+        {
+          "title": "Concurrency within one processor",
+          "chapters": [
+            {
+              "id": "ch-18",
+              "number": 18,
+              "title": "System/360 Model 91: overlapping instruction work",
+              "page": 276,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0292.htm",
+              "path": "chapters/ch-18.md"
+            },
+            {
+              "id": "ch-19",
+              "number": 19,
+              "title": "Tomasulo: tags and multiple execution units",
+              "page": 293,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0309.htm",
+              "path": "chapters/ch-19.md"
+            },
+            {
+              "id": "ch-20",
+              "number": 20,
+              "title": "ILLIAC IV and array processing",
+              "page": 306,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0322.htm"
+            },
+            {
+              "id": "ch-21",
+              "number": 21,
+              "title": "STARAN and associative processing",
+              "page": 317,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0333.htm"
+            }
+          ]
+        },
+        {
+          "title": "Multiprocessors",
+          "chapters": [
+            {
+              "id": "ch-22",
+              "number": 22,
+              "title": "The C.mmp multiprocessor and Hydra",
+              "page": 350,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0366.htm"
+            },
+            {
+              "id": "ch-23",
+              "number": 23,
+              "title": "Pluribus and fault-tolerant multiprocessing",
+              "page": 371,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0387.htm"
+            }
+          ]
+        },
+        {
+          "title": "Networks",
+          "chapters": [
+            {
+              "id": "ch-24",
+              "number": 24,
+              "title": "ARPANET's Interface Message Processor",
+              "page": 402,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0418.htm"
+            },
+            {
+              "id": "ch-25",
+              "number": 25,
+              "title": "ALOHA and shared-channel access",
+              "page": 416,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0432.htm"
+            },
+            {
+              "id": "ch-26",
+              "number": 26,
+              "title": "Early Ethernet and distributed packet switching",
+              "page": 429,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0445.htm"
+            }
+          ]
+        },
+        {
+          "title": "Fault-tolerant systems",
+          "chapters": [
+            {
+              "id": "ch-27",
+              "number": 27,
+              "title": "STAR and self-repair",
+              "page": 448,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0464.htm"
+            },
+            {
+              "id": "ch-28",
+              "number": 28,
+              "title": "Fault tolerance in local ESS processors",
+              "page": 459,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0475.htm"
+            },
+            {
+              "id": "ch-29",
+              "number": 29,
+              "title": "Tandem 16 and fault containment",
+              "page": 470,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0486.htm"
+            }
+          ]
+        },
+        {
+          "title": "Machines designed around languages",
+          "chapters": [
+            {
+              "id": "ch-30",
+              "number": 30,
+              "title": "The SYMBOL computer",
+              "page": 489,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0505.htm"
+            },
+            {
+              "id": "ch-31",
+              "number": 31,
+              "title": "Dual processors in the HP 9845A",
+              "page": 508,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0524.htm"
+            },
+            {
+              "id": "ch-32",
+              "number": 32,
+              "title": "IBM System/38",
+              "page": 533,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0549.htm"
+            }
+          ]
+        },
+        {
+          "title": "Personal computing",
+          "chapters": [
+            {
+              "id": "ch-33",
+              "number": 33,
+              "title": "The Xerox Alto",
+              "page": 549,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0565.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Computer classes",
+      "sections": [
+        {
+          "title": "Single-chip microcomputers",
+          "chapters": [
+            {
+              "id": "ch-34",
+              "number": 34,
+              "title": "Inside the TMS1000 and TMS1200",
+              "page": 587,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0603.htm"
+            },
+            {
+              "id": "ch-35",
+              "number": 35,
+              "title": "Inside the PIC 1650",
+              "page": 602,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0618.htm"
+            }
+          ]
+        },
+        {
+          "title": "Microcomputers",
+          "chapters": [
+            {
+              "id": "ch-36",
+              "number": 36,
+              "title": "Microcomputer design trends",
+              "page": 612,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0628.htm"
+            },
+            {
+              "id": "ch-37",
+              "number": 37,
+              "title": "Intel's 8008, 8080, 8085 and 8086",
+              "page": 615,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0631.htm",
+              "path": "chapters/ch-37.md"
+            }
+          ]
+        },
+        {
+          "title": "Minicomputers",
+          "chapters": [
+            {
+              "id": "ch-38",
+              "number": 38,
+              "title": "The DEC PDP-11 instruction architecture",
+              "page": 649,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0665.htm"
+            },
+            {
+              "id": "ch-39",
+              "number": 39,
+              "title": "How PDP-11 implementations differ",
+              "page": 666,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0682.htm"
+            }
+          ]
+        },
+        {
+          "title": "Large computers and supercomputers",
+          "chapters": [
+            {
+              "id": "ch-40",
+              "number": 40,
+              "title": "System/360: the programmer-visible contract",
+              "page": 695,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0711.htm",
+              "path": "chapters/ch-40.md"
+            },
+            {
+              "id": "ch-41",
+              "number": 41,
+              "title": "System/360: one architecture, different implementations",
+              "page": 711,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0727.htm",
+              "path": "chapters/ch-41.md"
+            },
+            {
+              "id": "ch-42",
+              "number": 42,
+              "title": "VAX-11/780 and virtual addressing",
+              "page": 716,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0732.htm"
+            },
+            {
+              "id": "ch-43",
+              "number": 43,
+              "title": "Concurrency in the CDC 6600",
+              "page": 730,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0746.htm"
+            },
+            {
+              "id": "ch-44",
+              "number": 44,
+              "title": "The CRAY-1 and vector processing",
+              "page": 743,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0759.htm"
+            },
+            {
+              "id": "ch-45",
+              "number": 45,
+              "title": "TI ASC and modular supercomputing",
+              "page": 753,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0769.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Families and compatibility",
+      "sections": [
+        {
+          "title": "Minicomputer families",
+          "chapters": [
+            {
+              "id": "ch-46",
+              "number": 46,
+              "title": "Compatibility across the PDP-8 family",
+              "page": 767,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0783.htm"
+            },
+            {
+              "id": "ch-47",
+              "number": 47,
+              "title": "How the PDP-11 evolved",
+              "page": 776,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0792.htm"
+            }
+          ]
+        },
+        {
+          "title": "Hewlett-Packard calculators",
+          "chapters": [
+            {
+              "id": "ch-48",
+              "number": 48,
+              "title": "HP 9100A: a programmable calculator",
+              "page": 787,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0803.htm"
+            },
+            {
+              "id": "ch-49",
+              "number": 49,
+              "title": "The HP 9810, 9820 and 9830",
+              "page": 801,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0817.htm"
+            },
+            {
+              "id": "ch-50",
+              "number": 50,
+              "title": "Comparing Hewlett-Packard calculator designs",
+              "page": 824,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0840.htm"
+            }
+          ]
+        },
+        {
+          "title": "IBM System/360 and System/370 families",
+          "chapters": [
+            {
+              "id": "ch-51",
+              "number": 51,
+              "title": "System/370 architecture",
+              "page": 830,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0846.htm"
+            },
+            {
+              "id": "ch-52",
+              "number": 52,
+              "title": "Scaling the System/360 and System/370 families",
+              "page": 856,
+              "source": "https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0872.htm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "01",
+      "title": "Thinking in layers",
+      "path": "module-01.md"
+    },
+    {
+      "id": "02",
+      "title": "Build a small instruction-set machine",
+      "path": "module-02.md"
+    },
+    {
+      "id": "03",
+      "title": "Datapaths and microprogrammed control",
+      "path": "module-03.md"
+    },
+    {
+      "id": "04",
+      "title": "Memory, addressing and protection",
+      "path": "module-04.md"
+    },
+    {
+      "id": "05",
+      "title": "I/O and asynchronous events",
+      "path": "module-05.md"
+    },
+    {
+      "id": "06",
+      "title": "Pipelining and parallel arithmetic",
+      "path": "module-06.md"
+    },
+    {
+      "id": "07",
+      "title": "Multiprocessors and communication",
+      "path": "module-07.md"
+    },
+    {
+      "id": "08",
+      "title": "Computer networks and reliable systems",
+      "path": "module-08.md"
+    },
+    {
+      "id": "09",
+      "title": "Architecture case-study laboratory",
+      "path": "module-09.md"
+    },
+    {
+      "id": "10",
+      "title": "Bonus: Rotating memory and timing-aware code",
+      "path": "module-10.md"
+    },
+    {
+      "id": "11",
+      "title": "Bonus: Unusual instruction formats and arithmetic",
+      "path": "module-11.md"
+    },
+    {
+      "id": "12",
+      "title": "Bonus: Decimal business machines and desktop calculators",
+      "path": "module-12.md"
+    },
+    {
+      "id": "13",
+      "title": "Bonus: Dedicated controllers, displays and real-time I/O",
+      "path": "module-13.md"
+    },
+    {
+      "id": "14",
+      "title": "Bonus: Hardware designed around languages",
+      "path": "module-14.md"
+    },
+    {
+      "id": "15",
+      "title": "Bonus: Early computer families and distributed systems",
+      "path": "module-15.md"
+    }
+  ]
+}

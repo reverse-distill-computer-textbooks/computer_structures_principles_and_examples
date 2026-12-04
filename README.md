@@ -1,48 +1,28 @@
-# Computer Structures — independent study guide
+# Computer Structures: independent study guide
 
-Original university-level computer architecture study modules, inspired by historical computing and the subject matter of *Computer Structures: Principles and Examples*, Daniel P. Siewiorek, C. Gordon Bell and Allen Newell, McGraw-Hill, 1982, ISBN 9780070573024. [Author's publication site](https://gordonbell.azurewebsites.net/CyberMuseumPubs.htm).
+Original undergraduate study notes keyed to the chapter numbers of *Computer Structures: Principles and Examples* (Daniel P. Siewiorek, C. Gordon Bell and Allen Newell, McGraw-Hill, 1982). This is an independent companion, not an official edition or a substitute for the historical papers. The repository license covers original material here, not the linked book, papers or diagrams.
 
-This is an independent companion, not an official edition or a chapter-by-chapter reconstruction. The source book remains copyrighted. The examples and diagrams are newly authored; the existing repository license applies to original repository content, not third-party publications.
+## Read and study
 
-## Read
+Open the [GitHub Pages reader](https://reverse-distill-computer-textbooks.github.io/computer_structures_principles_and_examples/). The chapter index and sidebar use the same [catalog](book.json). “Source only” means the original reading is linked but no companion note has been written. The nine original topical modules and six historical bonuses comparing the 1971 and 1982 editions remain available in the reader, including existing `#01` through `#15` links.
 
-Open [index.html](index.html) via GitHub Pages, or read the Markdown files directly on GitHub. For local use, run `python3 -m http.server 8000` from the repository root and visit http://localhost:8000/. An HTTP server is required for fetching Markdown. The reader uses pinned CDN libraries and needs network access to them.
+| Route | What to compare |
+| --- | --- |
+| [PDP-8 layers](chapters/ch-08.md) → [AMD PDP-8 implementation](chapters/ch-15.md) | The same ISA through an architectural trace and a microcycle trace |
+| [Am2901/2909](chapters/ch-13.md) → [Am2903/2910](chapters/ch-14.md) | Arithmetic width versus microaddress width; carry, shifting and sequencing |
+| [System/360 contract](chapters/ch-40.md) → [family implementations](chapters/ch-41.md) | Separate programmer-visible effects from model-specific timing |
+| [IBM Model 30](chapters/ch-12.md) → [Model 91](chapters/ch-18.md) → [Tomasulo](chapters/ch-19.md) | Reuse a narrow datapath versus overlap work and tag dependencies |
+| [Early Intel](chapters/ch-37.md) | Source translation, binary compatibility and the bus/prefetch boundary |
 
-## Study modules
+Run the self-contained examples using Python 3.10+ (standard library only):
 
-- [01 · Thinking in layers](module-01.md)
-- [02 · Build a small instruction-set machine](module-02.md)
-- [03 · Datapaths and microprogrammed control](module-03.md)
-- [04 · Memory, addressing and protection](module-04.md)
-- [05 · I/O and asynchronous events](module-05.md)
-- [06 · Pipelining and parallel arithmetic](module-06.md)
-- [07 · Multiprocessors and communication](module-07.md)
-- [08 · Computer networks and reliable systems](module-08.md)
-- [09 · Architecture case-study laboratory](module-09.md)
+```sh
+python3 -m unittest discover -s tests -v
+python3 labs/architecture.py
+```
 
-## Bonus historical chapters (1971 → 1982)
+The examples are teaching models, not complete emulators or historical timing claims. For local reading, run `python3 -m http.server 8000` here and open [localhost:8000](http://localhost:8000/). Markdown rendering and syntax highlighting use pinned browser libraries; without them the reader shows plain text.
 
-- [10 · Bonus: Rotating memory and timing-aware code](module-10.md)
-- [11 · Bonus: Unusual instruction formats and arithmetic](module-11.md)
-- [12 · Bonus: Decimal business machines and desktop calculators](module-12.md)
-- [13 · Bonus: Dedicated controllers, displays and real-time I/O](module-13.md)
-- [14 · Bonus: Hardware designed around languages](module-14.md)
-- [15 · Bonus: Early computer families and distributed systems](module-15.md)
+To publish another chapter, add its Markdown file and set its `path` in `book.json`. Start each note with an H1 and use H2s for its section outline. No parallel sidebar or chapter list needs editing.
 
-The edition comparison uses the 1971 and 1982 tables of contents and the 1982 preface. Absence of a standalone case study is distinguished from removal of an entire concept. Individual editorial motivations are identified as interpretations unless documented.
-
-## Study method
-
-Read the design problem, explain the alternative, identify the trade-off, execute the Python 3 examples, then answer the exam checks without looking. SystemVerilog snippets illustrate RTL and require a simulator/testbench for dynamic testing.
-
-## Publishing
-
-In repository Settings → Pages, choose Deploy from a branch, main, /(root), if available. The repository is public. Pages must be enabled in the repository settings before the site is served. Expected project URL once enabled: https://reverse-distill-computer-textbooks.github.io/computer_structures_principles_and_examples/
-
-To add a module, create its Markdown file and add its path/title to the manifest in index.html. Diagrams use paths relative to the repository root.
-
-## Further reading
-
-- [Gordon Bell's publications](https://gordonbell.azurewebsites.net/CyberMuseumPubs.htm)
-- [Computer History Museum collection](https://www.computerhistory.org/collections/)
-- [Bitsavers historical manuals](https://bitsavers.org/)
+Original textbook contents: [chapters 1–29](https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/contents.html) and [chapters 30–52](https://gordonbell.azurewebsites.net/computer_structures_principles_and_examples/csp0008.htm). Chapter labels in this companion are editorial; the source pages provide the original titles.
