@@ -6,6 +6,7 @@
   const results = get("results"), status = get("status"), pager = get("pager");
   const make = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
   const idx = {id:"index", title:"Chapter index"};
+  const labs = {id:"labs", title:"Python and Rust labs", path:"labs/README.md"};
   let book;
   try {
     const response = await fetch("book.json");
@@ -16,11 +17,11 @@
     return;
   }
   const chapters = book.parts.flatMap(p => p.sections.flatMap(s => s.chapters));
-  const entries = [idx, ...chapters, ...book.modules];
+  const entries = [idx, labs, ...chapters, ...book.modules];
   const notes = entries.filter(e => e.path);
   const cache = new Map(), navLinks = new Map();
   let pageGeneration = 0, searchGeneration = 0;
-  const label = e => e.number ? `${e.number} · ${e.title}` : e.path ? `${e.id} · ${e.title}` : e.title;
+  const label = e => e === labs ? e.title : e.number ? `${e.number} · ${e.title}` : e.path ? `${e.id} · ${e.title}` : e.title;
   function link(e, text = label(e)) {
     const a = make("a", text);
     a.href = "#" + e.id;
@@ -44,6 +45,7 @@
     parent.append(a);
   }
   addNav(nav, idx);
+  addNav(nav, labs);
   for (const part of book.parts) {
     const parent = createGroup(nav, part.title);
     for (const section of part.sections) {
@@ -70,12 +72,15 @@
     const intro = make("p", `${available.length} of ${chapters.length} chapter notes published. Every chapter has a link to the historical reading. The 15 earlier topic and bonus modules are still available in the sidebar.`);
     article.replaceChildren(make("h1", idx.title), intro, make("h2", "Start with the case studies"));
     const ready = make("ul", "");
-    available.forEach(e => {
+    const selected = ["ch-08","ch-15","ch-19","ch-37","ch-40"];
+    available.filter(e => selected.includes(e.id)).forEach(e => {
       const li = make("li", "");
       li.append(link(e));
       ready.append(li);
     });
-    article.append(ready);
+    const lab = make("p", "Run the companion models in either language: ");
+    lab.append(link(labs));
+    article.append(ready, lab);
     for (const part of book.parts) {
       article.append(make("h2", part.title));
       for (const section of part.sections) {

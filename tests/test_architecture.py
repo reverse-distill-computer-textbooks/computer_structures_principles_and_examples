@@ -98,7 +98,7 @@ class ArchitectureTests(unittest.TestCase):
             for alt, path in re.findall(r"(!?)\[[^\]]+\]\(([^\s)]+)\)", doc):
                 new_note = "number" in e
                 if new_note and path.startswith("#"):
-                    self.assertIn(path[1:], [x["id"] for x in chapters + book["modules"]])
+                    self.assertIn(path[1:], ["labs", "index", *(x["id"] for x in chapters + book["modules"])])
                 if new_note and path.startswith(("images/","labs/")):
                     self.assertTrue(((p.parent if path.startswith(".") else ROOT) / path).is_file(), path)
                 if alt and not path.startswith(("http://","https://")):
